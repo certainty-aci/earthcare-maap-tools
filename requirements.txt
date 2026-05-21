@@ -1,0 +1,14 @@
+aiohttp
+fsspec
+h5netcdf
+h5py
+ipykernel
+matplotlib
+netcdf4
+numpy
+pandas
+pystac_client
+requests
+tqdm
+xarray
+git+https://bitbucket.org/smason/ectools.git
