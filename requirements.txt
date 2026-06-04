@@ -7,7 +7,7 @@ matplotlib
 netcdf4
 numpy
 pandas
-pystac_client
+pystac-client
 requests
 tqdm
 xarray
